@@ -1,0 +1,6 @@
+<li class="tarjeta">
+  <p class="tarjeta-fecha"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time></p>
+  {{ with .Params.autor_libro }}<p class="tarjeta-autor">{{ . }}</p>{{ end }}
+  <h3 class="tarjeta-titulo"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+  {{ with .Params.resenador }}<p class="tarjeta-resenador">Reseña de {{ . }}{{ with $.Params.afiliacion }}, <span class="afiliacion">{{ . }}</span>{{ end }}</p>{{ end }}
+</li>

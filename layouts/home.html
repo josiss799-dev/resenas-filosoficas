@@ -1,0 +1,18 @@
+{{ define "main" }}
+<section class="bienvenida">
+  {{ .Content }}
+</section>
+
+<section>
+  <h2 class="seccion-titulo">Reseñas recientes</h2>
+  {{ $resenas := where site.RegularPages "Section" "resenas" }}
+  {{ if $resenas }}
+  <ol class="lista-resenas">
+    {{ range first 10 $resenas.ByDate.Reverse }}{{ partial "tarjeta-resena.html" . }}{{ end }}
+  </ol>
+  <p class="ver-mas"><a href="{{ (site.GetPage "/resenas").RelPermalink }}">Ver todas las reseñas →</a></p>
+  {{ else }}
+  <p>Todavía no hay reseñas publicadas.</p>
+  {{ end }}
+</section>
+{{ end }}

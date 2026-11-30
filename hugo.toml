@@ -1,0 +1,50 @@
+# ============================================================
+#  Configuración general del sitio
+#  (Puedes cambiar el título, el lema y la descripción aquí.)
+# ============================================================
+
+baseURL = "https://example.org/"   # Se ajusta solo al publicar en GitHub Pages
+locale = "es"
+defaultContentLanguage = "es"
+title = "Reseñas Filosóficas"
+
+removePathAccents = true            # "reseña" -> "resena" en las direcciones web
+disableKinds = ["taxonomy", "term"]
+enableRobotsTXT = true
+
+[params]
+  lema = "Revista digital de reseñas de libros de filosofía"
+  descripcion = "Reseñas académicas de libros de filosofía recientes, en español."
+
+[pagination]
+  pagerSize = 20
+
+[permalinks.page]
+  resenas = "/resenas/:slug/"
+
+[outputs]
+  home = ["html", "rss", "json"]   # json = índice para el buscador
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+# ---------------- Menú principal ----------------
+[[menus.principal]]
+  name = "Reseñas"
+  pageRef = "/resenas"
+  weight = 10
+
+[[menus.principal]]
+  name = "Archivo"
+  pageRef = "/archivo"
+  weight = 20
+
+[[menus.principal]]
+  name = "Buscar"
+  pageRef = "/buscar"
+  weight = 30
+
+[[menus.principal]]
+  name = "Acerca de"
+  pageRef = "/acerca"
+  weight = 40

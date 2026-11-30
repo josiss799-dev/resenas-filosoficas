@@ -1,0 +1,36 @@
+{{ define "main" }}
+<article class="resena">
+  <header class="resena-cabecera{{ with .Params.portada }} con-portada{{ end }}">
+    {{ with .Params.portada }}<img class="portada" src="{{ . | relURL }}" alt="Portada de {{ $.Title }}">{{ end }}
+    <div class="ficha">
+      {{ with .Params.autor_libro }}<p class="ficha-autor">{{ . }}</p>{{ end }}
+      <h1 class="ficha-titulo">{{ .Title }}</h1>
+      {{- $datos := slice -}}
+      {{- with .Params.editorial }}{{ $datos = $datos | append (string .) }}{{ end -}}
+      {{- with .Params.anio_libro }}{{ $datos = $datos | append (string .) }}{{ end -}}
+      {{- with .Params.paginas }}{{ $datos = $datos | append (printf "%v pp." .) }}{{ end -}}
+      {{- with .Params.isbn }}{{ $datos = $datos | append (printf "ISBN %v" .) }}{{ end -}}
+      {{ with $datos }}<p class="ficha-datos">{{ delimit . ", " }}</p>{{ end }}
+    </div>
+  </header>
+
+  <div class="resena-firma">
+    {{ with .Params.resenador }}<p>Reseña de <strong>{{ . }}</strong>{{ with $.Params.afiliacion }}, {{ . }}{{ end }}</p>{{ end }}
+    <p class="fecha">Publicada el <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time></p>
+  </div>
+
+  <div class="resena-cuerpo">
+    {{ .Content }}
+  </div>
+
+  <aside class="como-citar">
+    <h2>Cómo citar esta reseña</h2>
+    <p>{{ with .Params.resenador }}{{ . }} {{ end }}({{ .Date.Year }}). Reseña de {{ with .Params.autor_libro }}{{ . }}, {{ end }}<em>{{ .Title }}</em>. <em>{{ site.Title }}</em>, {{ .Date | time.Format ":date_long" }}. {{ .Permalink }}</p>
+  </aside>
+
+  <nav class="resena-nav" aria-label="Otras reseñas">
+    {{ with .PrevInSection }}<a class="nav-anterior" href="{{ .RelPermalink }}"><small>← Reseña anterior</small>{{ .Title }}</a>{{ else }}<span></span>{{ end }}
+    {{ with .NextInSection }}<a class="nav-siguiente" href="{{ .RelPermalink }}"><small>Reseña siguiente →</small>{{ .Title }}</a>{{ else }}<span></span>{{ end }}
+  </nav>
+</article>
+{{ end }}

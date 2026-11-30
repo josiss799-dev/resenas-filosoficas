@@ -1,0 +1,97 @@
+# Configuración del panel de edición (Pages CMS: https://app.pagescms.org)
+# Define los formularios que verás al escribir o editar reseñas.
+
+media:
+  input: static/uploads
+  output: /uploads
+
+content:
+  - name: resenas
+    label: Reseñas
+    type: collection
+    path: content/resenas
+    view:
+      fields: [title, autor_libro, resenador, date]
+      sort: date
+      order: desc
+    fields:
+      - name: title
+        label: Título del libro
+        type: string
+        required: true
+      - name: autor_libro
+        label: Autor(es) del libro
+        description: "Ej.: María Pérez, o Juan López (ed.)"
+        type: string
+        required: true
+      - name: editorial
+        label: Editorial
+        type: string
+      - name: anio_libro
+        label: Año de publicación del libro
+        type: string
+      - name: paginas
+        label: Número de páginas
+        type: number
+      - name: isbn
+        label: ISBN
+        type: string
+      - name: portada
+        label: Imagen de la portada del libro (opcional)
+        type: image
+      - name: resenador
+        label: Autor(a) de la reseña
+        type: string
+        required: true
+      - name: afiliacion
+        label: Afiliación del reseñador(a)
+        description: "Universidad o institución"
+        type: string
+      - name: date
+        label: Fecha de publicación de la reseña
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+      - name: resumen
+        label: Resumen breve (opcional)
+        description: "Una o dos frases. Aparece en los resultados de búsqueda."
+        type: text
+      - name: draft
+        label: Borrador (no publicar todavía)
+        type: boolean
+        default: false
+      - name: body
+        label: Texto de la reseña
+        type: rich-text
+        options:
+          format: markdown
+
+  - name: inicio
+    label: Texto de bienvenida (portada)
+    type: file
+    path: content/_index.md
+    fields:
+      - name: title
+        label: Título
+        type: string
+        hidden: true
+      - name: body
+        label: Texto de bienvenida
+        type: rich-text
+        options:
+          format: markdown
+
+  - name: acerca
+    label: Página "Acerca de"
+    type: file
+    path: content/acerca.md
+    fields:
+      - name: title
+        label: Título
+        type: string
+      - name: body
+        label: Contenido
+        type: rich-text
+        options:
+          format: markdown

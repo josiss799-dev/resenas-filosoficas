@@ -1,0 +1,7 @@
+{{ define "main" }}
+<article class="pagina">
+  <h1 class="pagina-titulo">Página no encontrada</h1>
+  <p>La página que buscas no existe o ha cambiado de dirección.</p>
+  <p><a href="{{ site.Home.RelPermalink }}">Volver al inicio</a> · <a href="{{ (site.GetPage "/buscar").RelPermalink }}">Buscar una reseña</a></p>
+</article>
+{{ end }}

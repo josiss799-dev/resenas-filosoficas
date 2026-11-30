@@ -1,0 +1,9 @@
+{{ define "main" }}
+<h1 class="pagina-titulo">{{ .Title }}</h1>
+{{ .Content }}
+{{ $pag := .Paginate .Pages.ByDate.Reverse }}
+<ol class="lista-resenas">
+  {{ range $pag.Pages }}{{ partial "tarjeta-resena.html" . }}{{ end }}
+</ol>
+{{ partial "paginacion.html" $pag }}
+{{ end }}

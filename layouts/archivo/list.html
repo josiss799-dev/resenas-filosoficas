@@ -1,0 +1,26 @@
+{{ define "main" }}
+<h1 class="pagina-titulo">{{ .Title }}</h1>
+{{ .Content }}
+{{ $resenas := where site.RegularPages "Section" "resenas" }}
+{{ $grupos := $resenas.GroupByDate "2006" }}
+{{ if $grupos }}
+<nav class="anios" aria-label="Años">
+  {{ range $grupos }}<a href="#anio-{{ .Key }}">{{ .Key }} <small>({{ len .Pages }})</small></a>{{ end }}
+</nav>
+{{ range $grupos }}
+<section class="anio" id="anio-{{ .Key }}">
+  <h2>{{ .Key }}</h2>
+  <ul class="archivo-lista">
+    {{ range .Pages.ByDate.Reverse }}
+    <li>
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format "2 Jan" }}</time>
+      <span><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.autor_libro }} <span class="archivo-autor">— {{ . }}</span>{{ end }}</span>
+    </li>
+    {{ end }}
+  </ul>
+</section>
+{{ end }}
+{{ else }}
+<p>Todavía no hay reseñas publicadas.</p>
+{{ end }}
+{{ end }}

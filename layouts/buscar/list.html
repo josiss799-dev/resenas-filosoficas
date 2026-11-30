@@ -1,0 +1,11 @@
+{{ define "main" }}
+<h1 class="pagina-titulo">{{ .Title }}</h1>
+<form class="buscador" role="search" onsubmit="return false">
+  <label class="oculto" for="q">Buscar reseñas</label>
+  <input id="q" type="search" placeholder="Título, autor, reseñador o tema…" autocomplete="off" autofocus>
+</form>
+<p id="estado" class="buscador-estado">Cargando…</p>
+<ol id="resultados" class="lista-resenas"></ol>
+{{ with site.Home.OutputFormats.Get "json" }}<script>window.INDICE_URL = {{ .RelPermalink }};</script>{{ end }}
+<script src="{{ "js/buscar.js" | relURL }}" defer></script>
+{{ end }}

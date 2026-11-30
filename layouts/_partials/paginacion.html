@@ -1,0 +1,7 @@
+{{ if gt .TotalPages 1 }}
+<nav class="paginacion" aria-label="Paginación">
+  {{ with .Prev }}<a href="{{ .URL }}">← Más recientes</a>{{ else }}<span></span>{{ end }}
+  <span class="paginacion-estado">Página {{ .PageNumber }} de {{ .TotalPages }}</span>
+  {{ with .Next }}<a href="{{ .URL }}">Anteriores →</a>{{ else }}<span></span>{{ end }}
+</nav>
+{{ end }}

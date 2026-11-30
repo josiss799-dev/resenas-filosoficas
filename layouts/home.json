@@ -1,0 +1,14 @@
+{{- $items := slice -}}
+{{- range (where site.RegularPages "Section" "resenas").ByDate.Reverse -}}
+  {{- $items = $items | append (dict
+      "titulo" .Title
+      "url" .RelPermalink
+      "autor" (string (.Params.autor_libro | default ""))
+      "resenador" (string (.Params.resenador | default ""))
+      "afiliacion" (string (.Params.afiliacion | default ""))
+      "fecha" (.Date | time.Format ":date_long")
+      "resumen" (string (.Params.resumen | default ""))
+      "texto" (.Plain | truncate 6000 "")
+  ) -}}
+{{- end -}}
+{{- $items | jsonify -}}
