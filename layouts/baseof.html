@@ -5,28 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ if .IsHome }}{{ site.Title }} · {{ site.Params.lema }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
   <meta name="description" content="{{ with .Params.resumen }}{{ . }}{{ else }}{{ site.Params.descripcion }}{{ end }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&display=swap">
   <link rel="stylesheet" href="{{ "css/estilo.css" | relURL }}">
   {{ with site.Home.OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .RelPermalink }}" title="{{ site.Title }}">{{ end }}
 </head>
 <body>
   <header class="cabecera">
-    <div class="contenedor cabecera-interior">
+    <div class="contenedor">
       <a class="marca" href="{{ site.Home.RelPermalink }}">
         <span class="marca-titulo">{{ site.Title }}</span>
         <span class="marca-lema">{{ site.Params.lema }}</span>
       </a>
-      <form class="cabecera-buscar" action="{{ (site.GetPage "/buscar").RelPermalink }}" method="get" role="search">
-        <label class="oculto" for="q-cabecera">Buscar reseñas</label>
-        <input id="q-cabecera" name="q" type="search" placeholder="Buscar reseñas…">
-      </form>
-    </div>
-    <nav class="menu" aria-label="Menú principal">
-      <div class="contenedor">
+      <nav class="menu" aria-label="Menú principal">
         {{- range site.Menus.principal }}
         <a href="{{ .URL }}"{{ if or ($.IsMenuCurrent "principal" .) ($.HasMenuCurrent "principal" .) }} class="activo" aria-current="page"{{ end }}>{{ .Name }}</a>
         {{- end }}
-      </div>
-    </nav>
+      </nav>
+    </div>
   </header>
 
   <main class="contenedor contenido">
@@ -34,9 +31,9 @@
   </main>
 
   <footer class="pie">
-    <div class="contenedor">
-      <p>© {{ now.Year }} {{ site.Title }} · {{ site.Params.descripcion }}</p>
-      {{ with site.Home.OutputFormats.Get "rss" }}<p><a href="{{ .RelPermalink }}">Suscribirse por RSS</a></p>{{ end }}
+    <div class="contenedor pie-interior">
+      <span>© {{ now.Year }} {{ site.Title }}</span>
+      {{ with site.Home.OutputFormats.Get "rss" }}<a href="{{ .RelPermalink }}">RSS</a>{{ end }}
     </div>
   </footer>
 </body>
