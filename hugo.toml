@@ -2,7 +2,7 @@
 #  Configuración general del sitio
 # ============================================================
 
-baseURL = "https://resenascusco.netlify.app/"
+baseURL = "https://revistaresenas.pages.dev/"
 locale = "es"
 defaultContentLanguage = "es"
 title = "Revista de Reseñas"
