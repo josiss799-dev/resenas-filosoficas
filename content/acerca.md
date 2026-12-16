@@ -6,7 +6,7 @@ title: Acerca de
 
 ## Enfoque
 
-A diferencia de las notas divulgativas o promocionales, buscamos textos breves pero analíticos que examinen con rigor las propuestas, argumentos y límites de obras relevantes en **humanidades, ciencias sociales, filosofía, historia, literatura, derecho y artes**.
+Buscamos textos breves pero analíticos que examinen con rigor las propuestas, argumentos y límites de obras relevantes en **humanidades, ciencias sociales, filosofía, historia, literatura, derecho y artes**.
 
 El portal funciona bajo un régimen de **publicación continua**: cada reseña aprobada y editada se publica de forma inmediata e individual, sin esperar al cierre de un número semestral, y está abierta tanto a novedades editoriales como a la relectura crítica de obras fundamentales de cada disciplina.
 
