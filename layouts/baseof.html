@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ if .IsHome }}{{ site.Title }} · {{ site.Params.lema }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
+  <title>{{ if .IsHome }}{{ site.Title }}{{ with site.Params.lema }} · {{ . }}{{ end }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
   <meta name="description" content="{{ with .Params.resumen }}{{ . }}{{ else }}{{ site.Params.descripcion }}{{ end }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,7 +16,7 @@
     <div class="contenedor">
       <a class="marca" href="{{ site.Home.RelPermalink }}">
         <span class="marca-titulo">{{ site.Title }}</span>
-        <span class="marca-lema">{{ site.Params.lema }}</span>
+        {{- with site.Params.lema }}<span class="marca-lema">{{ . }}</span>{{ end }}
       </a>
       <nav class="menu" aria-label="Menú principal">
         {{- range site.Menus.principal }}

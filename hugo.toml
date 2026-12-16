@@ -12,7 +12,7 @@ disableKinds = ["taxonomy", "term"]
 enableRobotsTXT = true
 
 [params]
-  lema = "Crítica de libros en humanidades y ciencias sociales"
+  lema = ""
   descripcion = "Publicación digital de reseñas críticas en humanidades, ciencias sociales, filosofía, historia, literatura y artes."
 
 [pagination]
