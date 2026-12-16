@@ -4,8 +4,6 @@ title: Para autores
 
 Invitamos a docentes, investigadores, tesistas, escritores y lectores especializados a enviar reseñas críticas de libros dentro de las áreas de **humanidades, ciencias sociales, filosofía, historia, literatura, derecho y artes**.
 
-Buscamos textos claros, directos y argumentados: no publicamos resúmenes descriptivos de solapa, notas promocionales ni comentarios laudatorios de compromiso.
-
 ---
 
 ## 1. Qué libros se pueden reseñar
@@ -16,7 +14,7 @@ Puedes proponer una colaboración en cualquiera de estas tres modalidades:
 - **Relectura crítica:** obras publicadas con anterioridad —incluidos clásicos de cada disciplina o estudios clave sobre la realidad andina y peruana— cuya discusión resulte pertinente frente a debates actuales.
 - **Reseña conjunta:** lectura comparativa de dos libros que aborden un mismo problema desde enfoques o tradiciones distintas.
 
-**Exclusiones:** no se admiten manuales escolares, autoediciones sin respaldo editorial ni libros con cuyos autores mantengas vínculo de coautoría, parentesco o dependencia laboral directa.
+**Exclusiones:** no se admiten libros con cuyos autores mantengas vínculo de coautoría, parentesco o dependencia laboral directa.
 
 ---
 
@@ -25,12 +23,13 @@ Puedes proponer una colaboración en cualquiera de estas tres modalidades:
 - **Extensión orientativa:** entre **1.200 y 3.000 palabras** para reseñas individuales (hasta **4.000 palabras** en reseñas conjuntas).
 - **Sin resumen (*abstract*) ni palabras clave.**
 
-Para que el texto se lea con fluidez como un ensayo crítico —y no como un informe técnico—, recomendamos organizarlo en cuatro momentos (puedes separarlos con numeración romana `I, II, III, IV` o sin subtítulos):
+### 1. Apertura y tesis del libro
 
-1. **Apertura y tesis del libro:** presenta de forma directa el problema que aborda la obra y la tesis central de su autor. Si se trata de una relectura, explica brevemente por qué vale la pena volver a discutirla hoy.
-2. **Reconstrucción del argumento:** expón con fidelidad cómo el autor sostiene su propuesta, agrupando el contenido por ejes o problemas (evita resumir el índice capítulo por capítulo).
-3. **Discusión crítica (núcleo de la reseña):** dedica **al menos la mitad del texto** a evaluar la solidez de los argumentos, señalar supuestos discutibles, omisiones relevantes o contrastar la obra con otras posturas, apoyándote siempre en pasajes concretos del libro.
-4. **Balance de cierre:** un párrafo final que pondere el aporte efectivo de la obra y señale para qué lectores, campos o debates resulta provechosa.
+### 2. Reconstrucción del argumento
+
+### 3. Discusión crítica
+
+### 4. Balance de cierre
 
 ---
 
