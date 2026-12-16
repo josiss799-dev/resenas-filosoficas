@@ -22,7 +22,7 @@
   --display: "Fraunces", "Iowan Old Style", Georgia, serif;
   --cuerpo: "Newsreader", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
   --sans: "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --ancho: 840px;
+  --ancho: 920px;
 }
 
 * { box-sizing: border-box; }
@@ -38,8 +38,8 @@ body {
   background: var(--fondo);
   color: var(--tinta);
   font-family: var(--cuerpo);
-  font-size: 1.38rem;
-  line-height: 1.72;
+  font-size: 1.56rem;
+  line-height: 1.74;
 }
 
 a {
@@ -60,7 +60,7 @@ img { max-width: 100%; height: auto; }
 hr {
   border: none;
   border-top: 1px solid var(--linea);
-  margin: 2.35rem 0;
+  margin: 2.4rem 0;
 }
 
 .contenedor {
@@ -79,7 +79,7 @@ hr {
 
 /* ---------- Cabecera editorial ---------- */
 .cabecera {
-  padding-top: 2.75rem;
+  padding-top: 2.85rem;
 }
 
 .marca {
@@ -87,14 +87,14 @@ hr {
   text-align: center;
   text-decoration: none;
   color: var(--tinta);
-  padding-bottom: 1.55rem;
+  padding-bottom: 1.65rem;
 }
 .marca:hover { color: var(--tinta); }
 
 .marca-titulo {
   display: inline-block;
   font-family: var(--display);
-  font-size: clamp(2.45rem, 5.3vw, 3.35rem);
+  font-size: clamp(2.65rem, 5.5vw, 3.65rem);
   font-weight: 500;
   letter-spacing: -0.025em;
   line-height: 1.06;
@@ -106,7 +106,7 @@ hr {
   display: block;
   margin-top: 0.45rem;
   font-family: var(--sans);
-  font-size: 0.95rem;
+  font-size: 1.05rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--suave);
@@ -116,18 +116,18 @@ hr {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 0.5rem 1.85rem;
-  padding: 0.82rem 0;
+  gap: 0.6rem 2.1rem;
+  padding: 0.95rem 0;
   border-top: 2px solid var(--linea-fuerte);
   border-bottom: 1px solid var(--linea);
 }
 
 .menu a {
   font-family: var(--sans);
-  font-size: 0.86rem;
-  font-weight: 500;
+  font-size: 1.06rem;
+  font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
   color: var(--tinta-suave);
   text-decoration: none;
   padding: 0.2rem 0;
@@ -140,7 +140,6 @@ hr {
 
 .menu a.activo {
   color: var(--bosque);
-  font-weight: 600;
 }
 
 .menu a.activo::after {
@@ -148,41 +147,41 @@ hr {
   position: absolute;
   left: 0;
   right: 0;
-  bottom: -0.86rem;
-  height: 2px;
+  bottom: -0.99rem;
+  height: 2.5px;
   background: var(--ocre);
 }
 
 /* ---------- Contenido general ---------- */
 .contenido {
-  padding-top: 2.85rem;
+  padding-top: 2.9rem;
   padding-bottom: 4.5rem;
   min-height: 58vh;
 }
 
 .pagina-titulo {
   font-family: var(--display);
-  font-size: 2.3rem;
+  font-size: 2.55rem;
   font-weight: 500;
   letter-spacing: -0.02em;
   line-height: 1.15;
   color: var(--tinta);
-  margin: 0 0 1.4rem;
+  margin: 0 0 1.45rem;
   font-variation-settings: "SOFT" 30, "WONK" 0;
 }
 
 .pagina p {
-  margin: 0 0 1.2rem;
+  margin: 0 0 1.25rem;
 }
 
 .pagina ul,
 .pagina ol {
-  margin: 0.75rem 0 1.4rem;
-  padding-left: 1.45rem;
+  margin: 0.8rem 0 1.45rem;
+  padding-left: 1.55rem;
 }
 
 .pagina li {
-  margin-bottom: 0.6rem;
+  margin-bottom: 0.65rem;
 }
 
 .pagina strong {
@@ -192,7 +191,7 @@ hr {
 
 .pagina code {
   font-family: var(--sans);
-  font-size: 0.85em;
+  font-size: 0.84em;
   background: var(--fondo-alt);
   color: var(--bosque-oscuro);
   padding: 0.12rem 0.42rem;
@@ -201,33 +200,33 @@ hr {
 
 h2 {
   font-family: var(--display);
-  font-size: 1.62rem;
+  font-size: 1.82rem;
   font-weight: 500;
   letter-spacing: -0.015em;
   line-height: 1.25;
   color: var(--bosque-oscuro);
-  margin: 2.3rem 0 0.85rem;
+  margin: 2.35rem 0 0.9rem;
   font-variation-settings: "SOFT" 30, "WONK" 0;
 }
 
 h3 {
   font-family: var(--sans);
-  font-size: 1.12rem;
+  font-size: 1.26rem;
   font-weight: 600;
   letter-spacing: 0.015em;
   color: var(--tinta);
-  margin: 0.9rem 0 0.5rem;
+  margin: 0.95rem 0 0.55rem;
 }
 
 .pagina h3 {
-  padding-left: 0.8rem;
-  border-left: 2px solid var(--ocre);
+  padding-left: 0.85rem;
+  border-left: 2.5px solid var(--ocre);
 }
 
 blockquote {
-  margin: 2rem 0;
-  padding: 0.25rem 0 0.25rem 1.4rem;
-  border-left: 2px solid var(--bosque);
+  margin: 2.1rem 0;
+  padding: 0.25rem 0 0.25rem 1.5rem;
+  border-left: 2.5px solid var(--bosque);
   color: var(--tinta-suave);
   font-style: italic;
 }
@@ -238,19 +237,19 @@ blockquote {
   justify-content: space-between;
   align-items: baseline;
   gap: 1rem;
-  margin-bottom: 1.4rem;
-  padding-bottom: 0.75rem;
+  margin-bottom: 1.45rem;
+  padding-bottom: 0.8rem;
   border-bottom: 1px solid var(--linea);
 }
 
 .seccion-encabezado .pagina-titulo {
   margin: 0;
-  font-size: 1.9rem;
+  font-size: 2.15rem;
 }
 
 .seccion-total {
   font-family: var(--sans);
-  font-size: 0.88rem;
+  font-size: 1rem;
   font-weight: 500;
   letter-spacing: 0.05em;
   text-transform: uppercase;
@@ -260,7 +259,7 @@ blockquote {
 .cuadros-secciones {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 0.95rem;
+  gap: 1.05rem;
 }
 
 .cuadro-seccion {
@@ -268,11 +267,11 @@ blockquote {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  min-height: 136px;
-  padding: 1.2rem 1.05rem 1rem 1.15rem;
+  min-height: 154px;
+  padding: 1.35rem 1.15rem 1.1rem 1.25rem;
   background: var(--superficie);
   border: 1px solid var(--linea);
-  border-left: 3px solid var(--bosque);
+  border-left: 3.5px solid var(--bosque);
   text-decoration: none;
   color: var(--tinta);
   transition: border-color 0.18s ease, background-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
@@ -293,12 +292,12 @@ blockquote {
 
 .cuadro-nombre {
   font-family: var(--display);
-  font-size: 1.32rem;
+  font-size: 1.54rem;
   font-weight: 500;
   letter-spacing: -0.015em;
-  line-height: 1.22;
+  line-height: 1.2;
   color: var(--tinta);
-  margin: 0 0 0.8rem;
+  margin: 0 0 0.9rem;
   font-variation-settings: "SOFT" 30, "WONK" 0;
 }
 
@@ -310,13 +309,13 @@ blockquote {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding-top: 0.55rem;
+  padding-top: 0.6rem;
   border-top: 1px solid var(--linea);
 }
 
 .cuadro-conteo {
   font-family: var(--sans);
-  font-size: 0.82rem;
+  font-size: 0.96rem;
   font-weight: 500;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -325,7 +324,7 @@ blockquote {
 
 .cuadro-flecha {
   font-family: var(--sans);
-  font-size: 0.98rem;
+  font-size: 1.15rem;
   color: var(--suave);
   transition: transform 0.18s ease, color 0.18s ease;
 }
@@ -339,17 +338,17 @@ blockquote {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 1.2rem;
-  padding-bottom: 0.7rem;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.75rem;
   border-bottom: 1px solid var(--linea);
 }
 
 .volver-secciones {
   font-family: var(--sans);
-  font-size: 0.86rem;
+  font-size: 0.98rem;
   font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.09em;
+  letter-spacing: 0.08em;
   color: var(--bosque);
   text-decoration: none;
 }
@@ -359,7 +358,7 @@ blockquote {
 
 .seccion-conteo {
   font-family: var(--sans);
-  font-size: 0.86rem;
+  font-size: 0.98rem;
   font-weight: 500;
   letter-spacing: 0.05em;
   text-transform: uppercase;
@@ -380,10 +379,10 @@ blockquote {
 }
 
 .tarjeta {
-  padding: 1.85rem 0 1.95rem 1.2rem;
+  padding: 1.95rem 0 2.05rem 1.3rem;
   margin-bottom: 0;
   border-bottom: 1px solid var(--linea);
-  border-left: 2px solid transparent;
+  border-left: 2.5px solid transparent;
   transition: border-left-color 0.18s ease;
 }
 .tarjeta:first-child {
@@ -404,40 +403,40 @@ blockquote {
   align-items: center;
   flex-wrap: wrap;
   gap: 0.5rem;
-  margin-bottom: 0.7rem;
+  margin-bottom: 0.75rem;
 }
 
 .tarjeta-etiquetas {
   display: flex;
   align-items: center;
-  gap: 0.45rem;
+  gap: 0.5rem;
 }
 
 .etiqueta {
   font-family: var(--sans);
-  font-size: 0.8rem;
+  font-size: 0.92rem;
   font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.09em;
+  letter-spacing: 0.08em;
   color: var(--bosque);
   background: var(--bosque-tinte);
-  padding: 0.18rem 0.55rem;
+  padding: 0.2rem 0.6rem;
 }
 
 .etiqueta-mod {
   font-family: var(--sans);
-  font-size: 0.8rem;
+  font-size: 0.92rem;
   font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.09em;
+  letter-spacing: 0.08em;
   color: var(--ocre);
   background: var(--ocre-tinte);
-  padding: 0.18rem 0.55rem;
+  padding: 0.2rem 0.6rem;
 }
 
 .tarjeta-fecha {
   font-family: var(--sans);
-  font-size: 0.86rem;
+  font-size: 0.98rem;
   letter-spacing: 0.02em;
   color: var(--suave);
   font-variant-numeric: tabular-nums;
@@ -445,7 +444,7 @@ blockquote {
 
 .tarjeta-autor {
   font-family: var(--sans);
-  font-size: 0.92rem;
+  font-size: 1.05rem;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -454,12 +453,12 @@ blockquote {
 
 .tarjeta-titulo {
   font-family: var(--display);
-  margin: 0.22rem 0 0.4rem;
-  font-size: 1.76rem;
+  margin: 0.25rem 0 0.45rem;
+  font-size: 2.02rem;
   font-style: normal;
   font-weight: 500;
   letter-spacing: -0.018em;
-  line-height: 1.22;
+  line-height: 1.2;
   font-variation-settings: "SOFT" 30, "WONK" 0;
 }
 .tarjeta-titulo a {
@@ -472,24 +471,30 @@ blockquote {
 
 .tarjeta-edicion {
   font-family: var(--sans);
-  font-size: 0.92rem;
+  font-size: 1.05rem;
   color: var(--suave);
-  margin-bottom: 0.55rem !important;
+  margin-bottom: 0.6rem !important;
 }
 
 .tarjeta-resenador {
-  font-size: 1.14rem;
+  font-size: 1.35rem;
+  color: var(--tinta-suave);
+  margin-top: 0.55rem !important;
+}
+.tarjeta-resenador strong {
+  font-family: var(--display);
+  font-size: 1.42rem;
+  font-weight: 500;
   color: var(--tinta);
-  margin-top: 0.5rem !important;
 }
 .por-etiqueta {
   font-family: var(--sans);
-  font-size: 0.84rem;
-  font-weight: 500;
+  font-size: 0.98rem;
+  font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.07em;
+  letter-spacing: 0.06em;
   color: var(--suave);
-  margin-right: 0.25rem;
+  margin-right: 0.28rem;
 }
 .tarjeta-resenador .afiliacion,
 .afiliacion {
@@ -497,54 +502,54 @@ blockquote {
 }
 
 .tarjeta-resumen {
-  margin-top: 0.6rem !important;
-  font-size: 1.16rem;
-  line-height: 1.62;
+  margin-top: 0.65rem !important;
+  font-size: 1.32rem;
+  line-height: 1.64;
   color: var(--tinta-suave);
 }
 
 /* ---------- Reseña individual ---------- */
 .resena-cabecera {
-  padding-bottom: 1.75rem;
+  padding-bottom: 1.85rem;
 }
 .resena-cabecera.con-portada {
   display: grid;
-  grid-template-columns: 140px 1fr;
-  gap: 1.85rem;
+  grid-template-columns: 148px 1fr;
+  gap: 1.9rem;
   align-items: start;
 }
 .portada {
-  width: 140px;
+  width: 148px;
   border: 1px solid var(--linea);
 }
 
 .ficha-etiqueta {
   display: inline-block;
-  margin: 0 0 0.9rem;
+  margin: 0 0 0.95rem;
   font-family: var(--sans);
-  font-size: 0.82rem;
+  font-size: 0.94rem;
   font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.11em;
+  letter-spacing: 0.1em;
   color: var(--bosque);
   background: var(--bosque-tinte);
-  padding: 0.24rem 0.65rem;
+  padding: 0.25rem 0.7rem;
 }
 
 .ficha-autor {
   margin: 0;
   font-family: var(--sans);
-  font-size: 0.98rem;
+  font-size: 1.12rem;
   font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.09em;
+  letter-spacing: 0.08em;
   color: var(--ocre);
 }
 
 .ficha-titulo {
   font-family: var(--display);
-  margin: 0.32rem 0 0.9rem;
-  font-size: clamp(2.15rem, 4.6vw, 2.8rem);
+  margin: 0.35rem 0 0.95rem;
+  font-size: clamp(2.35rem, 4.8vw, 3.05rem);
   font-weight: 500;
   font-style: normal;
   line-height: 1.14;
@@ -555,18 +560,18 @@ blockquote {
 
 .ficha-datos {
   margin: 0;
-  padding-left: 0.8rem;
-  border-left: 2px solid var(--ocre);
+  padding-left: 0.85rem;
+  border-left: 2.5px solid var(--ocre);
   font-family: var(--sans);
-  font-size: 0.96rem;
+  font-size: 1.1rem;
   line-height: 1.55;
   color: var(--tinta-suave);
 }
 
 .ficha-segundo {
-  margin: 0.6rem 0 0;
-  padding-left: 0.8rem;
-  font-size: 1.12rem;
+  margin: 0.65rem 0 0;
+  padding-left: 0.85rem;
+  font-size: 1.28rem;
   color: var(--tinta-suave);
 }
 
@@ -575,18 +580,23 @@ blockquote {
   justify-content: space-between;
   align-items: baseline;
   flex-wrap: wrap;
-  gap: 0.5rem 1.5rem;
-  padding: 1rem 0;
+  gap: 0.55rem 1.5rem;
+  padding: 1.1rem 0;
   border-top: 1.5px solid var(--linea-fuerte);
   border-bottom: 1px solid var(--linea);
-  font-size: 1.14rem;
+  font-size: 1.36rem;
   color: var(--tinta-suave);
 }
 .resena-firma p { margin: 0; }
-.resena-firma strong { font-weight: 500; color: var(--tinta); }
+.resena-firma strong {
+  font-family: var(--display);
+  font-size: 1.48rem;
+  font-weight: 500;
+  color: var(--tinta);
+}
 .resena-firma .orcid {
   font-family: var(--sans);
-  font-size: 0.84rem;
+  font-size: 0.96rem;
   font-weight: 600;
   letter-spacing: 0.06em;
   color: var(--bosque);
@@ -595,16 +605,16 @@ blockquote {
 .resena-firma .orcid:hover { color: var(--ocre); }
 .resena-firma .fecha {
   font-family: var(--sans);
-  font-size: 0.88rem;
+  font-size: 1.02rem;
   letter-spacing: 0.03em;
   color: var(--suave);
 }
 
 .resena-cuerpo {
-  padding-top: 1.95rem;
+  padding-top: 2.05rem;
 }
 .resena-cuerpo p {
-  margin: 0 0 1.35rem;
+  margin: 0 0 1.45rem;
   text-align: justify;
   hyphens: auto;
 }
@@ -612,72 +622,72 @@ blockquote {
 .resena-cuerpo .romano {
   text-align: center;
   font-family: var(--display);
-  font-size: 1.18rem;
+  font-size: 1.36rem;
   font-weight: 500;
   letter-spacing: 0.18em;
   color: var(--ocre);
-  margin: 2.3rem 0 1.25rem;
+  margin: 2.4rem 0 1.3rem;
 }
 .resena-cuerpo .romano:first-child {
   margin-top: 0.2rem;
 }
 
 .resena-cuerpo h3 {
-  margin: 2.6rem 0 0.9rem;
-  padding-top: 1.2rem;
+  margin: 2.7rem 0 0.95rem;
+  padding-top: 1.25rem;
   border-top: 1px solid var(--linea);
   font-family: var(--sans);
-  font-size: 0.88rem;
+  font-size: 1.02rem;
   font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.11em;
+  letter-spacing: 0.1em;
   color: var(--bosque);
 }
 
 .resena-cuerpo ul {
   list-style: none;
-  margin: 0 0 1.3rem;
+  margin: 0 0 1.35rem;
   padding: 0;
-  font-size: 1.15rem;
-  line-height: 1.65;
+  font-size: 1.32rem;
+  line-height: 1.66;
   color: var(--tinta-suave);
 }
 
 .resena-cuerpo ul li {
-  padding-left: 1.75rem;
-  text-indent: -1.75rem;
-  margin-bottom: 0.6rem;
+  padding-left: 1.85rem;
+  text-indent: -1.85rem;
+  margin-bottom: 0.65rem;
 }
 
 .footnotes {
   margin-top: 2.5rem;
   padding-top: 1rem;
   border-top: 1px solid var(--linea);
-  font-size: 1.1rem;
-  line-height: 1.62;
+  font-size: 1.25rem;
+  line-height: 1.64;
   color: var(--tinta-suave);
 }
 .footnotes hr { display: none; }
-.footnotes ol { padding-left: 1.35rem; margin: 0; }
+.footnotes ol { padding-left: 1.4rem; margin: 0; }
 .footnotes li { margin-bottom: 0.5rem; }
 
 .como-citar {
   margin-top: 3rem;
-  padding: 1.25rem 1.45rem;
+  padding: 1.35rem 1.5rem;
   background: var(--superficie);
   border: 1px solid var(--linea);
-  border-left: 3px solid var(--bosque);
-  font-size: 1.1rem;
-  line-height: 1.62;
+  border-left: 3.5px solid var(--bosque);
+  font-size: 1.26rem;
+  line-height: 1.64;
   color: var(--tinta-suave);
 }
 .como-citar h2 {
   margin: 0 0 0.5rem;
   font-family: var(--sans);
-  font-size: 0.82rem;
+  font-size: 0.94rem;
   font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.11em;
+  letter-spacing: 0.1em;
   color: var(--bosque);
 }
 .como-citar p { margin: 0; word-break: break-word; }
@@ -693,7 +703,7 @@ blockquote {
 .resena-nav a {
   font-family: var(--display);
   text-decoration: none;
-  font-size: 1.22rem;
+  font-size: 1.38rem;
   font-weight: 500;
   color: var(--tinta);
   line-height: 1.32;
@@ -702,7 +712,7 @@ blockquote {
 .resena-nav small {
   display: block;
   font-family: var(--sans);
-  font-size: 0.82rem;
+  font-size: 0.94rem;
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -715,7 +725,7 @@ blockquote {
 .anios {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem 0.75rem;
+  gap: 0.55rem 0.8rem;
   margin: 1.25rem 0 2rem;
   padding-bottom: 1.15rem;
   border-bottom: 1px solid var(--linea);
@@ -723,13 +733,13 @@ blockquote {
 }
 .anios a {
   text-decoration: none;
-  font-size: 0.94rem;
+  font-size: 1.06rem;
   font-weight: 600;
   letter-spacing: 0.04em;
   color: var(--bosque);
   background: var(--superficie);
   border: 1px solid var(--linea);
-  padding: 0.32rem 0.8rem;
+  padding: 0.35rem 0.85rem;
 }
 .anios a:hover {
   border-color: var(--bosque);
@@ -740,7 +750,7 @@ blockquote {
 .anio { margin-top: 2.25rem; }
 .anio h2 {
   font-family: var(--display);
-  font-size: 1.55rem;
+  font-size: 1.75rem;
   font-weight: 500;
   color: var(--tinta);
   border-bottom: 1.5px solid var(--linea-fuerte);
@@ -751,15 +761,15 @@ blockquote {
 .archivo-lista { list-style: none; margin: 0; padding: 0; }
 .archivo-lista li {
   display: grid;
-  grid-template-columns: 6.2rem 1fr;
-  gap: 0.9rem;
-  padding: 0.7rem 0;
+  grid-template-columns: 7rem 1fr;
+  gap: 0.95rem;
+  padding: 0.75rem 0;
   border-bottom: 1px solid var(--linea);
 }
 .archivo-lista li:last-child { border-bottom: none; }
 .archivo-lista time {
   font-family: var(--sans);
-  font-size: 0.9rem;
+  font-size: 1.02rem;
   font-weight: 500;
   color: var(--ocre);
   padding-top: 0.25rem;
@@ -776,18 +786,18 @@ blockquote {
 .archivo-autor {
   font-family: var(--sans);
   color: var(--suave);
-  font-size: 1rem;
+  font-size: 1.14rem;
 }
 
 /* ---------- Buscador ---------- */
 .buscador input {
   width: 100%;
   font-family: var(--display);
-  font-size: 1.5rem;
+  font-size: 1.65rem;
   color: var(--tinta);
-  padding: 0.8rem 1rem;
+  padding: 0.85rem 1.05rem;
   border: 1px solid var(--linea);
-  border-left: 3px solid var(--bosque);
+  border-left: 3.5px solid var(--bosque);
   background: var(--superficie);
   border-radius: 0;
 }
@@ -795,7 +805,7 @@ blockquote {
   color: var(--suave);
   font-family: var(--cuerpo);
   font-style: italic;
-  font-size: 1.32rem;
+  font-size: 1.48rem;
 }
 .buscador input:focus {
   outline: none;
@@ -805,18 +815,18 @@ blockquote {
 }
 .buscador-estado {
   font-family: var(--sans);
-  font-size: 0.9rem;
+  font-size: 1.02rem;
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--suave);
-  margin: 1.15rem 0 0.85rem;
+  margin: 1.2rem 0 0.9rem;
 }
 
 /* ---------- Pie ---------- */
 .pie {
   font-family: var(--sans);
-  font-size: 0.88rem;
+  font-size: 1rem;
   letter-spacing: 0.04em;
   color: var(--suave);
 }
@@ -825,7 +835,7 @@ blockquote {
   justify-content: space-between;
   align-items: center;
   gap: 1rem;
-  padding-top: 1.4rem;
+  padding-top: 1.45rem;
   padding-bottom: 2.5rem;
   border-top: 1.5px solid var(--linea-fuerte);
 }
@@ -833,17 +843,19 @@ blockquote {
 .pie a:hover { color: var(--ocre); }
 
 /* ---------- Móvil ---------- */
-@media (max-width: 680px) {
-  body { font-size: 1.22rem; }
+@media (max-width: 720px) {
+  body { font-size: 1.34rem; }
   .cabecera { padding-top: 2rem; }
   .marca { padding-bottom: 1.25rem; }
-  .menu { gap: 0.45rem 1.15rem; }
+  .menu { gap: 0.5rem 1.2rem; }
+  .menu a { font-size: 0.96rem; }
   .menu a.activo::after { display: none; }
   .contenido { padding-top: 2rem; padding-bottom: 3rem; }
   .cuadros-secciones { grid-template-columns: repeat(2, 1fr); }
-  .tarjeta { padding-left: 0.8rem; }
-  .resena-cabecera.con-portada { grid-template-columns: 96px 1fr; gap: 1rem; }
-  .portada { width: 96px; }
+  .cuadro-nombre { font-size: 1.38rem; }
+  .tarjeta { padding-left: 0.85rem; }
+  .resena-cabecera.con-portada { grid-template-columns: 100px 1fr; gap: 1rem; }
+  .portada { width: 100px; }
   .resena-cuerpo p { text-align: left; }
   .archivo-lista li { grid-template-columns: 1fr; gap: 0.1rem; }
   .resena-nav { grid-template-columns: 1fr; }

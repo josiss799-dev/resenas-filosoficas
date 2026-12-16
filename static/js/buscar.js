@@ -72,7 +72,7 @@
       if (r.resenador) {
         var pRes = elemento("p", "tarjeta-resenador");
         pRes.appendChild(elemento("span", "por-etiqueta", "Reseña de "));
-        pRes.appendChild(document.createTextNode(r.resenador));
+        pRes.appendChild(elemento("strong", null, r.resenador));
         if (r.afiliacion) pRes.appendChild(elemento("span", "afiliacion", " · " + r.afiliacion));
         li.appendChild(pRes);
       }

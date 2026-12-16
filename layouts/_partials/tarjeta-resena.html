@@ -15,5 +15,5 @@
   {{- with .Params.anio_libro }}{{ $ed = $ed | append (string .) }}{{ end -}}
   {{ with $ed }}<p class="tarjeta-edicion">{{ delimit . ", " }}</p>{{ end }}
 
-  {{ with .Params.resenador }}<p class="tarjeta-resenador"><span class="por-etiqueta">Reseña de</span> {{ . }}{{ with $.Params.afiliacion }} <span class="afiliacion">· {{ . }}</span>{{ end }}</p>{{ end }}
+  {{ with .Params.resenador }}<p class="tarjeta-resenador"><span class="por-etiqueta">Reseña de</span> <strong>{{ . }}</strong>{{ with $.Params.afiliacion }} <span class="afiliacion">· {{ . }}</span>{{ end }}</p>{{ end }}
 </li>
