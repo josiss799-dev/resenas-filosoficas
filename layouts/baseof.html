@@ -20,7 +20,8 @@
       </a>
       <nav class="menu" aria-label="Menú principal">
         {{- range site.Menus.principal }}
-        <a href="{{ .URL }}"{{ if or ($.IsMenuCurrent "principal" .) ($.HasMenuCurrent "principal" .) }} class="activo" aria-current="page"{{ end }}>{{ .Name }}</a>
+        {{- $esResenas := and (eq .PageRef "/") (or $.IsHome (eq $.Section "resenas")) }}
+        <a href="{{ .URL }}"{{ if or $esResenas (and (ne .PageRef "/") (or ($.IsMenuCurrent "principal" .) ($.HasMenuCurrent "principal" .))) }} class="activo" aria-current="page"{{ end }}>{{ .Name }}</a>
         {{- end }}
       </nav>
     </div>

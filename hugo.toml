@@ -30,7 +30,7 @@ enableRobotsTXT = true
 # ---------------- Menú principal ----------------
 [[menus.principal]]
   name = "Reseñas"
-  pageRef = "/resenas"
+  pageRef = "/"
   weight = 10
 
 [[menus.principal]]

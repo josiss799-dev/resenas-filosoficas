@@ -95,21 +95,6 @@ content:
         options:
           format: markdown
 
-  - name: inicio
-    label: Texto de bienvenida (portada)
-    type: file
-    path: content/_index.md
-    fields:
-      - name: title
-        label: Título
-        type: string
-        hidden: true
-      - name: body
-        label: Texto de bienvenida
-        type: rich-text
-        options:
-          format: markdown
-
   - name: para-autores
     label: Página "Para autores"
     type: file
