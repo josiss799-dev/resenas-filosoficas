@@ -8,16 +8,27 @@
 {{- end -}}
 
 <div id="vista-cuadros">
-  <h1 class="pagina-titulo">Reseñas</h1>
+  <div class="seccion-encabezado">
+    <h1 class="pagina-titulo">Secciones</h1>
+    <span class="seccion-total">{{ len $resenas }} {{ if eq (len $resenas) 1 }}reseña publicada{{ else }}reseñas publicadas{{ end }}</span>
+  </div>
   <div class="cuadros-secciones" role="navigation" aria-label="Secciones de reseñas">
-    <a class="cuadro-seccion" href="?area=Todas" data-area="Todas">
+    <a class="cuadro-seccion cuadro-todas" href="?area=Todas" data-area="Todas">
+      <div class="cuadro-tope">
+        <span class="cuadro-num">01</span>
+        <span class="cuadro-flecha" aria-hidden="true">→</span>
+      </div>
       <span class="cuadro-nombre">Todas</span>
       <span class="cuadro-conteo">{{ len $resenas }} {{ if eq (len $resenas) 1 }}reseña{{ else }}reseñas{{ end }}</span>
     </a>
-    {{- range $areas -}}
-      {{- $n := len (where $resenas "Params.area" .) -}}
-      <a class="cuadro-seccion" href="?area={{ . | urlquery }}" data-area="{{ . }}">
-        <span class="cuadro-nombre">{{ . }}</span>
+    {{- range $i, $area := $areas -}}
+      {{- $n := len (where $resenas "Params.area" $area) -}}
+      <a class="cuadro-seccion" href="?area={{ $area | urlquery }}" data-area="{{ $area }}">
+        <div class="cuadro-tope">
+          <span class="cuadro-num">{{ printf "%02d" (add $i 2) }}</span>
+          <span class="cuadro-flecha" aria-hidden="true">→</span>
+        </div>
+        <span class="cuadro-nombre">{{ $area }}</span>
         <span class="cuadro-conteo">{{ $n }} {{ if eq $n 1 }}reseña{{ else }}reseñas{{ end }}</span>
       </a>
     {{- end -}}
@@ -26,7 +37,7 @@
 
 <div id="vista-lista" hidden>
   <div class="vista-seccion-cabecera">
-    <a href="{{ .RelPermalink }}" id="btn-volver" class="volver-secciones">← Secciones</a>
+    <a href="{{ .RelPermalink }}" id="btn-volver" class="volver-secciones">← Todas las secciones</a>
     <span id="seccion-conteo" class="seccion-conteo"></span>
   </div>
   <h1 class="pagina-titulo" id="titulo-seccion">Todas las reseñas</h1>

@@ -53,17 +53,28 @@
     resultados.slice(0, 50).forEach(function (x) {
       var r = x.r;
       var li = elemento("li", "tarjeta");
-      var meta = r.fecha + (r.area ? " · " + r.area : "") + (r.modalidad && r.modalidad !== "Novedad" ? " · " + r.modalidad : "");
-      li.appendChild(elemento("p", "tarjeta-fecha", meta));
+
+      var meta = elemento("div", "tarjeta-meta");
+      var etiq = elemento("div", "tarjeta-etiquetas");
+      if (r.area) etiq.appendChild(elemento("span", "etiqueta", r.area));
+      if (r.modalidad && r.modalidad !== "Novedad") etiq.appendChild(elemento("span", "etiqueta-mod", r.modalidad));
+      meta.appendChild(etiq);
+      meta.appendChild(elemento("span", "tarjeta-fecha", r.fecha));
+      li.appendChild(meta);
+
       if (r.autor) li.appendChild(elemento("p", "tarjeta-autor", r.autor));
       var h = elemento("h3", "tarjeta-titulo");
       var a = elemento("a", null, r.titulo);
       a.href = r.url;
       h.appendChild(a);
       li.appendChild(h);
+
       if (r.resenador) {
-        li.appendChild(elemento("p", "tarjeta-resenador",
-          "Reseña de " + r.resenador + (r.afiliacion ? ", " + r.afiliacion : "")));
+        var pRes = elemento("p", "tarjeta-resenador");
+        pRes.appendChild(elemento("span", "por-etiqueta", "Reseña de "));
+        pRes.appendChild(document.createTextNode(r.resenador));
+        if (r.afiliacion) pRes.appendChild(elemento("span", "afiliacion", " · " + r.afiliacion));
+        li.appendChild(pRes);
       }
       var ex = extracto(r);
       if (ex) li.appendChild(elemento("p", "tarjeta-resumen", ex));

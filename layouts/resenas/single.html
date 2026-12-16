@@ -32,16 +32,17 @@
   </header>
 
   <div class="resena-firma">
-    {{ with .Params.resenador }}
-      <p>Reseña de <strong>{{ . }}</strong>
-        {{- with $.Params.afiliacion }}, {{ . }}{{ end -}}
+    <div class="firma-autor">
+      {{ with .Params.resenador }}
+        <span class="por-etiqueta">Reseña de</span> <strong>{{ . }}</strong>
+        {{- with $.Params.afiliacion }} <span class="afiliacion">· {{ . }}</span>{{ end -}}
         {{- with $.Params.orcid -}}
           {{- $id := replaceRE "^https?://orcid\\.org/" "" (string .) -}}
           {{ " · " }}<a class="orcid" href="https://orcid.org/{{ $id }}" target="_blank" rel="noopener">ORCID</a>
         {{- end -}}
-      </p>
-    {{ end }}
-    <p class="fecha">Publicada el <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time></p>
+      {{ end }}
+    </div>
+    <p class="fecha"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time></p>
   </div>
 
   <div class="resena-cuerpo">
