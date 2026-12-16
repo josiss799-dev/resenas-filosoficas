@@ -207,35 +207,90 @@ blockquote {
   font-style: italic;
 }
 
-/* ---------- Filtros por área ---------- */
-.filtros-area {
+/* ---------- Cuadros de secciones (Reseñas) ---------- */
+.cuadros-secciones {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.9rem;
+  margin-top: 1.5rem;
+}
+
+.cuadro-seccion {
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem 1.1rem;
-  margin: 0 0 0.75rem;
-  padding-bottom: 0.85rem;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 122px;
+  padding: 1.15rem 1rem;
+  background: #fff;
+  border: 1px solid var(--linea);
+  text-decoration: none;
+  color: var(--tinta);
+  transition: border-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.cuadro-seccion:hover {
+  border-color: var(--acento);
+  color: var(--tinta);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(26, 25, 23, 0.05);
+}
+
+.cuadro-nombre {
+  font-size: 1.08rem;
+  font-weight: 400;
+  line-height: 1.25;
+  color: var(--tinta);
+}
+
+.cuadro-seccion:hover .cuadro-nombre {
+  color: var(--acento);
+}
+
+.cuadro-conteo {
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  color: var(--suave);
+  margin-top: 0.75rem;
+}
+
+.vista-seccion-cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.65rem;
   border-bottom: 1px solid var(--linea);
 }
 
-.filtro-btn {
-  background: none;
-  border: none;
-  padding: 0.15rem 0;
-  cursor: pointer;
+.volver-secciones {
   font-family: var(--sans);
   font-size: 0.74rem;
   font-weight: 500;
-  letter-spacing: 0.08em;
   text-transform: uppercase;
+  letter-spacing: 0.1em;
   color: var(--suave);
-  transition: color 0.15s ease;
+  text-decoration: none;
 }
-.filtro-btn:hover { color: var(--tinta); }
-.filtro-btn.activo {
+.volver-secciones:hover {
   color: var(--acento);
-  text-decoration: underline;
-  text-underline-offset: 5px;
-  text-decoration-thickness: 1.5px;
+}
+
+.seccion-conteo {
+  font-family: var(--sans);
+  font-size: 0.74rem;
+  letter-spacing: 0.04em;
+  color: var(--suave);
+}
+
+.sin-resenas {
+  color: var(--suave);
+  font-style: italic;
+  margin-top: 1.5rem;
+}
+
+.tarjeta.ultima-visible {
+  border-bottom: none;
 }
 
 /* ---------- Listas de reseñas ---------- */
@@ -601,6 +656,7 @@ blockquote {
   .marca { padding-bottom: 1.25rem; }
   .menu { gap: 0.4rem 1.15rem; }
   .contenido { padding-top: 2rem; padding-bottom: 3rem; }
+  .cuadros-secciones { grid-template-columns: repeat(2, 1fr); }
   .resena-cabecera.con-portada { grid-template-columns: 90px 1fr; gap: 1rem; }
   .portada { width: 90px; }
   .resena-cuerpo p { text-align: left; }

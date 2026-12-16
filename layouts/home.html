@@ -10,7 +10,7 @@
   <ol class="lista-resenas">
     {{ range first 10 $resenas.ByDate.Reverse }}{{ partial "tarjeta-resena.html" . }}{{ end }}
   </ol>
-  <p class="ver-mas"><a href="{{ (site.GetPage "/resenas").RelPermalink }}">Ver todas las reseñas →</a></p>
+  <p class="ver-mas"><a href="{{ (site.GetPage "/resenas").RelPermalink }}">Explorar por sección →</a></p>
   {{ else }}
   <p>Todavía no hay reseñas publicadas.</p>
   {{ end }}

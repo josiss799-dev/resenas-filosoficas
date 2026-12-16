@@ -1,3 +1,3 @@
 ---
-title: Todas las reseñas
+title: Reseñas
 ---
