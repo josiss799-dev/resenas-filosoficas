@@ -1,4 +1,4 @@
-# Reseñas Filosóficas
+# Revista de Reseñas
 
 Sitio web de reseñas de libros de filosofía, al estilo de *Notre Dame Philosophical Reviews*.
 Es **gratuito**: se construye con [Hugo](https://gohugo.io), se publica en **GitHub Pages** y se edita con **Pages CMS** (un panel web sencillo).

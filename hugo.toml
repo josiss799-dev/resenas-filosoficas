@@ -5,7 +5,7 @@
 baseURL = "https://resenascusco.netlify.app/"
 locale = "es"
 defaultContentLanguage = "es"
-title = "Reseñas Cusco"
+title = "Revista de Reseñas"
 
 removePathAccents = true
 disableKinds = ["taxonomy", "term"]
