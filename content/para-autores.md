@@ -41,14 +41,12 @@ Puedes proponer una colaboración en cualquiera de estas tres modalidades:
 
 ---
 
-## 4. Envío y revisión
+## 4. Envío
 
-Envía tu propuesta de libro o tu manuscrito terminado (en formato `.docx`, `.odt` o Markdown) a:
+Envía tu propuesta de libro o tu manuscrito terminado únicamente en formato Word (`.docx`) a:
 
 - **Correo editorial:** *por definir*
 
 Al inicio del documento incluye:
 1. **Ficha completa del libro:** Autor(es), *Título completo*, Ciudad, Editorial, Año, número de páginas e ISBN (y traductor, si corresponde).
 2. **Tus datos:** Nombre y apellidos, filiación institucional o actividad actual (y código ORCID, opcional).
-
-Cada manuscrito pasa por revisión editorial —verificando equilibrio crítico, fidelidad expositiva, respaldo en el texto y claridad de redacción— con respuesta en un plazo aproximado de **dos semanas**. Una vez aprobada y editada, la reseña se publica de inmediato en el portal.
