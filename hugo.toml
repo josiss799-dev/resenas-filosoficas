@@ -1,20 +1,19 @@
 # ============================================================
 #  Configuración general del sitio
-#  (Puedes cambiar el título, el lema y la descripción aquí.)
 # ============================================================
 
-baseURL = "https://example.org/"   # Se ajusta solo al publicar en GitHub Pages
+baseURL = "https://resenascusco.netlify.app/"
 locale = "es"
 defaultContentLanguage = "es"
-title = "Reseñas Filosóficas"
+title = "Reseñas Cusco"
 
-removePathAccents = true            # "reseña" -> "resena" en las direcciones web
+removePathAccents = true
 disableKinds = ["taxonomy", "term"]
 enableRobotsTXT = true
 
 [params]
-  lema = "Revista digital de reseñas de libros de filosofía"
-  descripcion = "Reseñas académicas de libros de filosofía recientes, en español."
+  lema = "Crítica de libros en humanidades y ciencias sociales"
+  descripcion = "Publicación digital de reseñas críticas en humanidades, ciencias sociales, filosofía, historia, literatura y artes."
 
 [pagination]
   pagerSize = 20
@@ -23,7 +22,7 @@ enableRobotsTXT = true
   resenas = "/resenas/:slug/"
 
 [outputs]
-  home = ["html", "rss", "json"]   # json = índice para el buscador
+  home = ["html", "rss", "json"]
 
 [markup.goldmark.renderer]
   unsafe = true
@@ -45,6 +44,11 @@ enableRobotsTXT = true
   weight = 30
 
 [[menus.principal]]
+  name = "Para autores"
+  pageRef = "/para-autores"
+  weight = 40
+
+[[menus.principal]]
   name = "Acerca de"
   pageRef = "/acerca"
-  weight = 40
+  weight = 50

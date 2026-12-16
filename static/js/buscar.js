@@ -1,4 +1,4 @@
-// Buscador de reseñas: busca en título, autor, reseñador, resumen y texto.
+// Buscador de reseñas: busca en título, autor, área, reseñador, resumen y texto.
 // No distingue mayúsculas ni tildes.
 (function () {
   var input = document.getElementById("q");
@@ -53,7 +53,8 @@
     resultados.slice(0, 50).forEach(function (x) {
       var r = x.r;
       var li = elemento("li", "tarjeta");
-      li.appendChild(elemento("p", "tarjeta-fecha", r.fecha));
+      var meta = r.fecha + (r.area ? " · " + r.area : "") + (r.modalidad && r.modalidad !== "Novedad" ? " · " + r.modalidad : "");
+      li.appendChild(elemento("p", "tarjeta-fecha", meta));
       if (r.autor) li.appendChild(elemento("p", "tarjeta-autor", r.autor));
       var h = elemento("h3", "tarjeta-titulo");
       var a = elemento("a", null, r.titulo);
@@ -74,8 +75,8 @@
     .then(function (resp) { return resp.json(); })
     .then(function (datos) {
       indice = datos.map(function (r) {
-        r._principal = normalizar([r.titulo, r.autor, r.resenador].join(" "));
-        r._todo = normalizar([r.titulo, r.autor, r.resenador, r.afiliacion, r.resumen, r.texto].join(" "));
+        r._principal = normalizar([r.titulo, r.autor, r.resenador, r.area].join(" "));
+        r._todo = normalizar([r.titulo, r.autor, r.area, r.modalidad, r.resenador, r.afiliacion, r.resumen, r.texto].join(" "));
         return r;
       });
       var inicial = new URLSearchParams(location.search).get("q");

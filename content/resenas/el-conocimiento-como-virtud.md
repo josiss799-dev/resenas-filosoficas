@@ -1,10 +1,13 @@
 ---
 title: "El conocimiento como virtud: ensayos de epistemología naturalizada"
 autor_libro: "María Ejemplo (ed.)"
+ciudad: "Madrid"
 editorial: "Editorial Ejemplo"
 anio_libro: "2026"
 paginas: 312
 isbn: "978-0-000-00000-1"
+area: "Filosofía"
+modalidad: "Novedad"
 resenador: "Nombre del Reseñador"
 afiliacion: "Universidad de Ejemplo"
 date: 2026-11-20
@@ -14,16 +17,20 @@ draft: false
 
 *Este es un texto de ejemplo. Puedes borrar esta reseña desde el panel de edición.*
 
-Este volumen reúne doce ensayos que buscan tender puentes entre la epistemología de virtudes y los enfoques naturalistas en filosofía de la ciencia. La editora sostiene, en su introducción, que ambas tradiciones comparten un interés por las capacidades cognitivas reales de los agentes epistémicos, y que ese interés común puede servir de base para un programa de investigación unificado.
+## I
 
-## Estructura del libro
+Este volumen reúne doce ensayos que buscan tender puentes entre la epistemología de virtudes y los enfoques naturalistas en filosofía de la ciencia. La editora sostiene, en su introducción, que ambas tradiciones comparten un interés por las capacidades cognitivas reales de los agentes epistémicos (p. 14), y que ese interés común puede servir de base para un programa de investigación unificado.
 
-La obra se divide en tres partes. La primera aborda los fundamentos conceptuales del debate; la segunda examina estudios de caso tomados de la psicología cognitiva; y la tercera discute las implicaciones del enfoque para la práctica científica.
+## II
 
-## Evaluación crítica
+La obra se organiza en torno a tres ejes: los fundamentos conceptuales del debate, estudios de caso tomados de la psicología cognitiva y las implicaciones del enfoque para la práctica científica contemporánea.
 
-El principal mérito del libro reside en la claridad con que plantea el problema. Sin embargo, algunos capítulos asumen sin argumentar que las virtudes intelectuales pueden identificarse con disposiciones empíricamente medibles, una tesis que merecería mayor discusión.
+## III
 
-> «La virtud intelectual no es un lujo del espíritu, sino una condición del conocimiento.»
+El principal mérito del libro reside en la claridad con que plantea el problema. Sin embargo, varios capítulos asumen sin argumentar que las virtudes intelectuales pueden identificarse con disposiciones empíricamente medibles (pp. 118-124), una tesis que merecería mayor discusión crítica frente a casos de desacuerdo teórico legítimo.
 
-En suma, se trata de una contribución valiosa que interesará tanto a especialistas en epistemología como a filósofos de la ciencia.
+> «La virtud intelectual no es un lujo del espíritu, sino una condición del conocimiento.» (p. 203)
+
+## IV
+
+En suma, se trata de una contribución valiosa que interesará tanto a especialistas en teoría del conocimiento como a investigadores preocupados por la dimensión práctica de la investigación científica.

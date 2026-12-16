@@ -4,6 +4,8 @@
       "titulo" .Title
       "url" .RelPermalink
       "autor" (string (.Params.autor_libro | default ""))
+      "area" (string (.Params.area | default ""))
+      "modalidad" (string (.Params.modalidad | default ""))
       "resenador" (string (.Params.resenador | default ""))
       "afiliacion" (string (.Params.afiliacion | default ""))
       "fecha" (.Date | time.Format ":date_long")

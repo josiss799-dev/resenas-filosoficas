@@ -3,19 +3,44 @@
   <header class="resena-cabecera{{ with .Params.portada }} con-portada{{ end }}">
     {{ with .Params.portada }}<img class="portada" src="{{ . | relURL }}" alt="Portada de {{ $.Title }}">{{ end }}
     <div class="ficha">
+      {{- $etiquetas := slice -}}
+      {{- with .Params.area }}{{ $etiquetas = $etiquetas | append (string .) }}{{ end -}}
+      {{- with .Params.modalidad }}{{ $etiquetas = $etiquetas | append (string .) }}{{ end -}}
+      {{ with $etiquetas }}<p class="ficha-etiqueta">{{ delimit . " · " }}</p>{{ end }}
+
       {{ with .Params.autor_libro }}<p class="ficha-autor">{{ . }}</p>{{ end }}
       <h1 class="ficha-titulo">{{ .Title }}</h1>
+
+      {{- $lugar_ed := "" -}}
+      {{- if and .Params.ciudad .Params.editorial -}}
+        {{- $lugar_ed = printf "%v: %v" .Params.ciudad .Params.editorial -}}
+      {{- else if .Params.editorial -}}
+        {{- $lugar_ed = string .Params.editorial -}}
+      {{- else if .Params.ciudad -}}
+        {{- $lugar_ed = string .Params.ciudad -}}
+      {{- end -}}
+
       {{- $datos := slice -}}
-      {{- with .Params.editorial }}{{ $datos = $datos | append (string .) }}{{ end -}}
+      {{- with .Params.traductor }}{{ $datos = $datos | append (string .) }}{{ end -}}
+      {{- with $lugar_ed }}{{ $datos = $datos | append . }}{{ end -}}
       {{- with .Params.anio_libro }}{{ $datos = $datos | append (string .) }}{{ end -}}
       {{- with .Params.paginas }}{{ $datos = $datos | append (printf "%v pp." .) }}{{ end -}}
       {{- with .Params.isbn }}{{ $datos = $datos | append (printf "ISBN %v" .) }}{{ end -}}
       {{ with $datos }}<p class="ficha-datos">{{ delimit . ", " }}</p>{{ end }}
+      {{ with .Params.segundo_libro }}<p class="ficha-segundo">Junto con: {{ . }}</p>{{ end }}
     </div>
   </header>
 
   <div class="resena-firma">
-    {{ with .Params.resenador }}<p>Reseña de <strong>{{ . }}</strong>{{ with $.Params.afiliacion }}, {{ . }}{{ end }}</p>{{ end }}
+    {{ with .Params.resenador }}
+      <p>Reseña de <strong>{{ . }}</strong>
+        {{- with $.Params.afiliacion }}, {{ . }}{{ end -}}
+        {{- with $.Params.orcid -}}
+          {{- $id := replaceRE "^https?://orcid\\.org/" "" (string .) -}}
+          {{ " · " }}<a class="orcid" href="https://orcid.org/{{ $id }}" target="_blank" rel="noopener">ORCID</a>
+        {{- end -}}
+      </p>
+    {{ end }}
     <p class="fecha">Publicada el <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time></p>
   </div>
 

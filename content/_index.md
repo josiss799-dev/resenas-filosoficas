@@ -2,4 +2,4 @@
 title: Inicio
 ---
 
-**Reseñas Filosóficas** publica reseñas académicas de libros de filosofía recientes. Cada reseña ofrece una presentación del contenido del libro y una evaluación crítica de sus argumentos.
+Espacio de crítica bibliográfica en **humanidades, ciencias sociales, filosofía, historia, literatura y artes**. Publicamos reseñas analíticas tanto de libros recientes como de relecturas necesarias sobre obras clásicas, peruanas y andinas.

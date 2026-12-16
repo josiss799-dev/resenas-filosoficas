@@ -1,9 +1,43 @@
 {{ define "main" }}
 <h1 class="pagina-titulo">{{ .Title }}</h1>
 {{ .Content }}
+
+{{- $areas := slice -}}
+{{- range .Pages -}}
+  {{- with .Params.area -}}
+    {{- if not (in $areas .) -}}{{- $areas = $areas | append . -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if gt (len $areas) 1 }}
+<nav class="filtros-area" aria-label="Filtrar por área">
+  <button type="button" class="filtro-btn activo" data-filtro="">Todas</button>
+  {{- range sort $areas }}
+  <button type="button" class="filtro-btn" data-filtro="{{ . }}">{{ . }}</button>
+  {{- end }}
+</nav>
+{{- end }}
+
 {{ $pag := .Paginate .Pages.ByDate.Reverse }}
-<ol class="lista-resenas">
+<ol class="lista-resenas" id="lista-filtrable">
   {{ range $pag.Pages }}{{ partial "tarjeta-resena.html" . }}{{ end }}
 </ol>
 {{ partial "paginacion.html" $pag }}
+
+{{- if gt (len $areas) 1 }}
+<script>
+(function () {
+  var botones = document.querySelectorAll(".filtro-btn");
+  var tarjetas = document.querySelectorAll("#lista-filtrable .tarjeta");
+  botones.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var area = btn.getAttribute("data-filtro");
+      botones.forEach(function (b) { b.classList.toggle("activo", b === btn); });
+      tarjetas.forEach(function (t) {
+        t.style.display = (!area || t.getAttribute("data-area") === area) ? "" : "none";
+      });
+    });
+  });
+})();
+</script>
+{{- end }}
 {{ end }}

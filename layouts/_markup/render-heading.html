@@ -1,0 +1,2 @@
+{{- $esRomano := findRE "^(I|II|III|IV|V|VI|VII|VIII)$" (strings.TrimSpace .PlainText) -}}
+<h{{ .Level }} id="{{ .Anchor }}"{{ if $esRomano }} class="romano"{{ end }}>{{ .Text }}</h{{ .Level }}>
