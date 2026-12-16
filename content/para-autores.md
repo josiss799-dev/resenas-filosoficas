@@ -10,8 +10,8 @@ Invitamos a docentes, investigadores, tesistas, escritores y lectores especializ
 
 Puedes proponer una colaboración en cualquiera de estas tres modalidades:
 
-- **Novedad bibliográfica:** libros de investigación, ensayos, ediciones críticas o traducciones publicados en los últimos tres años (en español u otros idiomas).
-- **Relectura crítica:** obras publicadas con anterioridad —incluidos clásicos de cada disciplina o estudios clave sobre la realidad andina y peruana— cuya discusión resulte pertinente frente a debates actuales.
+- **Novedad bibliográfica:** libros de investigación, ensayos, ediciones críticas o traducciones publicados en los últimos cinco años (en español u otros idiomas).
+- **Relectura crítica:** obras publicadas con anterioridad —incluidos clásicos de cada disciplina— cuya discusión resulte pertinente frente a debates actuales.
 - **Reseña conjunta:** lectura comparativa de dos libros que aborden un mismo problema desde enfoques o tradiciones distintas.
 
 **Exclusiones:** no se admiten libros con cuyos autores mantengas vínculo de coautoría, parentesco o dependencia laboral directa.
