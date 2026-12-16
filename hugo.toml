@@ -13,7 +13,7 @@ enableRobotsTXT = true
 
 [params]
   lema = ""
-  descripcion = "Publicación digital de reseñas críticas en humanidades, ciencias sociales, filosofía, historia, literatura y artes."
+  descripcion = "Publicación digital de reseñas críticas de libros en filosofía, ciencias sociales y literatura."
 
 [pagination]
   pagerSize = 20

@@ -28,7 +28,7 @@ content:
         type: select
         options:
           placeholder: Selecciona un área
-          values: [Filosofía, Literatura, Historia, Ciencias Sociales, Humanidades, Derecho, Artes]
+          values: [Filosofía, Ciencias Sociales, Literatura]
       - name: modalidad
         label: Modalidad
         type: select

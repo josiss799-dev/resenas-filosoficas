@@ -1,5 +1,5 @@
 {{- $resenas := (where site.RegularPages "Section" "resenas").ByDate.Reverse -}}
-{{- $areasBase := slice "Filosofía" "Ciencias Sociales" "Humanidades" "Literatura" "Historia" "Derecho" "Artes" -}}
+{{- $areasBase := slice "Filosofía" "Ciencias Sociales" "Literatura" -}}
 {{- $areas := $areasBase -}}
 {{- range $resenas -}}
   {{- with .Params.area -}}

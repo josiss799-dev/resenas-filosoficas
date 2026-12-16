@@ -2,7 +2,7 @@
 title: Para autores
 ---
 
-Invitamos a docentes, investigadores, tesistas, escritores y lectores especializados a enviar reseñas críticas de libros dentro de las áreas de **humanidades, ciencias sociales, filosofía, historia, literatura, derecho y artes**.
+Invitamos a docentes, investigadores, tesistas, escritores y lectores especializados a enviar reseñas críticas de libros dentro de nuestras tres secciones: **filosofía**, **ciencias sociales** (incluyendo historia, economía, sociología, antropología, ciencia política y derecho) y **literatura** (narrativa, poesía, crítica y ensayo).
 
 ---
 
