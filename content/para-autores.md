@@ -35,9 +35,9 @@ Puedes proponer una colaboración en cualquiera de estas tres modalidades:
 
 ## 3. Citas, estilo y referencias
 
-- **Citas del libro reseñado:** indica únicamente la página entre paréntesis al final de la cita o paráfrasis: `(p. 42)` o `(pp. 105-108)`. Si el libro está en otro idioma, traduce las citas al español para mantener la fluidez de la lectura.
+- **Citas del libro reseñado:** en formato APA.
 - **Notas al pie:** resérvalas solo para aclaraciones conceptuales o históricas indispensables, nunca para referencias bibliográficas simples.
-- **Referencias externas:** si dialogas con otros estudios, cítalos en el texto como `(Apellido, año, p. X)` e incluye al final una lista breve bajo el título *Referencias complementarias* (máximo 6 a 8 entradas en formato APA).
+- **Referencias externas:** en formato APA.
 
 ---
 
